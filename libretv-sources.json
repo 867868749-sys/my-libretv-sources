@@ -1,0 +1,71 @@
+{
+  "name": "我的影视订阅源清单",
+  "version": 1,
+  "updatedAt": "2026-12-02",
+  "sources": [
+    {
+      "name": "极速资源",
+      "url": "https://jszyapi.com/api.php/provide/vod/",
+      "detail": "https://jszyapi.com",
+      "isAdult": false
+    },
+    {
+      "name": "光速资源",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "detail": "https://www.guangsuapi.com",
+      "isAdult": false
+    },
+    {
+      "name": "红牛资源",
+      "url": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "detail": "https://www.hongniuzy2.com",
+      "isAdult": false
+    },
+    {
+      "name": "无尽资源",
+      "url": "https://api.wujinapi.com/api.php/provide/vod/",
+      "detail": "https://www.wujinapi.com",
+      "isAdult": false
+    },
+    {
+      "name": "量子资源",
+      "url": "https://cj.lzcaiji.com/api.php/provide/vod/",
+      "detail": "https://cj.lzcaiji.com",
+      "isAdult": false
+    },
+    {
+      "name": "360资源",
+      "url": "https://360zyzz.com/api.php/provide/vod",
+      "detail": "https://360zyzz.com",
+      "isAdult": false
+    },
+    {
+      "name": "iKun资源",
+      "url": "https://ikunzyapi.com/api.php/provide/vod",
+      "detail": "https://ikunzyapi.com",
+      "isAdult": false
+    }
+  ],
+  "liveSources": [
+    {
+      "name": "央视+卫视+地方(V4)",
+      "url": "https://peterhchina.github.io/iptv/CNTV-V4.m3u",
+      "epg": "https://peterhchina.github.io/iptv/EPG.xml"
+    },
+    {
+      "name": "全部V4频道",
+      "url": "https://peterhchina.github.io/iptv/IPTV-V4.m3u",
+      "epg": "https://peterhchina.github.io/iptv/EPG.xml"
+    },
+    {
+      "name": "iptv-org 国内",
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+      "epg": ""
+    },
+    {
+      "name": "港澳台及海外",
+      "url": "https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u",
+      "epg": ""
+    }
+  ]
+}
